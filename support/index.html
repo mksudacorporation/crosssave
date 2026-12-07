@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossSave サポート / Support</title>
+<meta name="description" content="CrossSave のサポートページ。使い方とよくある質問。Support and FAQ for the CrossSave iOS app.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5f6368;
+    --border: #d8dbe0;
+    --accent: #0a60d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --fg: #f2f2f4;
+      --muted: #a1a5ad;
+      --border: #34363c;
+      --accent: #6aa6ff;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.3; margin: 8px 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.4em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 1.02rem; margin: 1.4em 0 0.2em; }
+  p, li { margin: 0.5em 0; }
+  ul, ol { padding-left: 1.4em; }
+  a { color: var(--accent); }
+  nav { margin: 12px 0 24px; color: var(--muted); }
+  hr.lang { border: 0; border-top: 4px solid var(--border); margin: 56px 0 8px; }
+</style>
+</head>
+<body>
+<main>
+
+<nav><a href="#ja">日本語</a> ・ <a href="#en">English</a></nav>
+
+<!-- ============================ 日本語 ============================ -->
+<section id="ja" lang="ja">
+  <h1>CrossSave サポート</h1>
+
+  <h2>CrossSave とは</h2>
+  <p>気になったリンクを、どのアプリからでも共有ボタンですばやく保存し、あとでフォルダに整理できる iPhone アプリです。アカウント登録は不要で、保存したリンクやフォルダはお使いの iPhone の中にだけ保存されます（運営者のサーバーはありません）。</p>
+
+  <h2>リンクの保存方法</h2>
+  <ol>
+    <li>Safari や他のアプリで、保存したいページを開きます。</li>
+    <li>共有ボタン（四角から矢印が出たアイコン）をタップします。</li>
+    <li>共有シートの「CrossSave」をタップします。「保存しました」と表示されれば保存完了です。</li>
+  </ol>
+  <h3>共有シートに CrossSave が表示されないとき</h3>
+  <ol>
+    <li>共有シートのアプリ一覧を右端までスクロールし、「その他」をタップします。</li>
+    <li>一覧から「CrossSave」を探し、オンにします。（「編集」から「お気に入り」に追加すると、一覧の先頭に表示できます。）</li>
+    <li>それでも表示されない場合は、アプリを一度開いてからもう一度お試しください。</li>
+  </ol>
+
+  <h2>Stack とフォルダ</h2>
+  <ul>
+    <li>保存したリンクは、まず「Stack」タブに届きます。タップで開き、長押しで名前の変更、フォルダへの移動、お気に入り、削除などができます。</li>
+    <li>「Folders」タブの「新しいフォルダ」でフォルダを作成し、リンクをテーマごとに整理できます。お気に入りにしたリンクは Folders の上部にまとまります。</li>
+    <li>検索では、URL やタイトルから保存済みのリンクを探せます。並び順（新しい順・古い順・タイトル・ドメイン）も変更できます。</li>
+  </ul>
+
+  <h2>バックアップと復元</h2>
+  <ul>
+    <li>「Settings」の「バックアップを書き出し」で、すべてのフォルダとリンクを JSON ファイルとして保存できます。保存先（ファイル App など）はご自身で選べます。</li>
+    <li>「バックアップから復元」で、書き出した JSON ファイルを選ぶと復元できます。<strong>復元すると現在のデータは上書きされます。</strong>実行前に書き出しておくと安心です。</li>
+    <li>機種変更の際は、書き出したファイルを新しい iPhone に移して復元してください。</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <h3>データはどこに保存されますか？</h3>
+  <p>保存したリンクやフォルダは、お使いの iPhone の中にだけ保存されます。CrossSave に運営者のサーバーはなく、アカウントもありません。広告・解析・追跡も行いません。ただし、サイトのアイコンを表示するため、保存したリンクのドメイン名（例: example.com）のみを Google のファビコン取得サービスへ送信します（URL の全体、タイトル、説明文は送信しません）。詳しくは<a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">プライバシーポリシー</a>をご覧ください。</p>
+  <h3>データを削除するには？</h3>
+  <p>リンクやフォルダはアプリ内で個別に削除できます。アプリを削除すると、端末内のすべてのデータが削除されます。書き出したバックアップファイルは、保存先から削除してください。</p>
+  <h3>リンクがアプリ内ブラウザで開く／他のアプリで開く違いは？</h3>
+  <p>「Settings」の「ユニバーサルリンクを開く」をオフにすると、リンクはアプリ内ブラウザで開きます。オンにすると、Amazon や YouTube など対応するアプリがあるリンクは、そのアプリで直接開きます。</p>
+  <h3>タイトルや画像が表示されません</h3>
+  <p>ページ情報は、保存したサイトから取得します。通信状況やサイト側の設定により取得できない場合があります。ネットワークに接続した状態でアプリを開き直してください。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>不具合のご報告やご質問は、下記のメールアドレスまでお送りください。機種名・iOS のバージョン・状況を添えていただけると、早く対応できます。</p>
+  <p>Makio Suda<br>メール: <a href="mailto:mksudacorporation@gmail.com">mksudacorporation@gmail.com</a></p>
+  <p><a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">プライバシーポリシー</a></p>
+</section>
+
+<hr class="lang">
+
+<!-- ============================ English ============================ -->
+<section id="en" lang="en">
+  <h1>CrossSave Support</h1>
+
+  <h2>What is CrossSave?</h2>
+  <p>CrossSave is an iPhone app that lets you save links from any app with the share sheet and organize them into folders later. There is no account to create, and your saved links and folders are stored only on your iPhone (there is no developer server).</p>
+
+  <h2>How to save a link</h2>
+  <ol>
+    <li>Open the page you want to save in Safari or another app.</li>
+    <li>Tap the Share button (the square with an arrow).</li>
+    <li>Tap "CrossSave" in the share sheet. When "Saved!" appears, you're done.</li>
+  </ol>
+  <h3>If CrossSave doesn't appear in the share sheet</h3>
+  <ol>
+    <li>Scroll the row of apps in the share sheet to the far right and tap "More".</li>
+    <li>Find "CrossSave" in the list and turn it on. (Tap "Edit" and add it to Favorites to keep it at the front of the row.)</li>
+    <li>If it still doesn't appear, open CrossSave once and try again.</li>
+  </ol>
+
+  <h2>Stack and folders</h2>
+  <ul>
+    <li>Saved links arrive in the Stack tab first. Tap a link to open it, or touch and hold to rename it, move it to a folder, favorite it, or delete it.</li>
+    <li>Create folders with "New Folder" in the "Folders" tab to group links by topic. Links you mark as favorites are collected at the top of Folders.</li>
+    <li>Search finds saved links by URL or title. You can also change the sort order (newest, oldest, title, or domain).</li>
+  </ul>
+
+  <h2>Backup and restore</h2>
+  <ul>
+    <li>"Export Backup" in Settings saves all your folders and links as a JSON file. You choose where it goes, such as the Files app.</li>
+    <li>"Restore from Backup" reads a JSON file you exported. <strong>Restoring replaces your current data</strong>, so export first to be safe.</li>
+    <li>When you get a new iPhone, move the exported file to it and restore.</li>
+  </ul>
+
+  <h2>FAQ</h2>
+  <h3>Where is my data stored?</h3>
+  <p>Your saved links and folders are stored only on your iPhone. CrossSave has no developer server and no account, and it does not show ads, run analytics, or track you. To display site icons, however, the App sends only the domain name of each saved link (for example, example.com) to Google's favicon service; full URLs, titles, and descriptions are not sent. See the <a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">Privacy Policy</a> for details.</p>
+  <h3>How do I delete my data?</h3>
+  <p>Delete links and folders in the app at any time. Deleting the app removes all of its data from your device. Backup files you exported stay where you saved them, so delete those there.</p>
+  <h3>What's the difference between opening links in the app and in another app?</h3>
+  <p>With "Open Universal Links" turned off, links open in the in-app browser. With it turned on, links that have a matching app, such as Amazon or YouTube, open directly in that app.</p>
+  <h3>A title or image is missing.</h3>
+  <p>Page details are fetched from the saved site. Some can't be retrieved because of network conditions or the site's settings. Reopen the app while connected to the internet.</p>
+
+  <h2>Contact</h2>
+  <p>Send bug reports and questions to the email below. Including your iPhone model, iOS version, and what happened helps us respond faster.</p>
+  <p>Makio Suda<br>Email: <a href="mailto:mksudacorporation@gmail.com">mksudacorporation@gmail.com</a></p>
+  <p><a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">Privacy Policy</a></p>
+</section>
+
+</main>
+</body>
+</html>
