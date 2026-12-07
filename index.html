@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrossSave プライバシーポリシー / Privacy Policy</title>
+<meta name="description" content="CrossSave のプライバシーポリシー。Privacy Policy for the CrossSave iOS app.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5f6368;
+    --border: #d8dbe0;
+    --accent: #0a60d0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --fg: #f2f2f4;
+      --muted: #a1a5ad;
+      --border: #34363c;
+      --accent: #6aa6ff;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.3; margin: 8px 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 0.4em; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  p, li { margin: 0.5em 0; }
+  ul { padding-left: 1.4em; }
+  a { color: var(--accent); }
+  nav { margin: 12px 0 24px; color: var(--muted); }
+  .meta { color: var(--muted); font-size: 0.9rem; }
+  table { width: 100%; border-collapse: collapse; margin: 0.8em 0; font-size: 0.95rem; }
+  th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { width: 34%; font-weight: 600; }
+  hr.lang { border: 0; border-top: 4px solid var(--border); margin: 56px 0 8px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+
+<nav><a href="#ja">日本語</a> ・ <a href="#en">English</a></nav>
+
+<!-- ============================ 日本語 ============================ -->
+<section id="ja" lang="ja">
+  <h1>CrossSave プライバシーポリシー</h1>
+  <p class="meta">制定日: 2026年10月9日 ／ 最終更新日: 2026年11月13日</p>
+
+  <p>Makio Suda（個人開発者。以下「当方」）は、iOS アプリ「CrossSave」（以下「本アプリ」）における利用者情報の取り扱いについて、以下のとおり定めます。</p>
+
+  <h2>基本方針</h2>
+  <ul>
+    <li>本アプリにはアカウント登録がなく、当方のサーバーは利用者のデータを受け取りません。</li>
+    <li>保存した URL・フォルダなどのデータは、利用者の端末内にのみ保存されます。ただし、サイトのアイコン表示のため、保存したリンクのドメイン名を Google のファビコン取得サービスへ送信します（下記「外部への通信」参照）。</li>
+    <li>本アプリは、利用者を追跡する目的でデータを収集・利用しません。広告の表示や行動分析（アナリティクス）も行いません。</li>
+  </ul>
+
+  <h2>端末内に保存される情報</h2>
+  <p>本アプリは、利用者の操作により次の情報を端末内に保存します。保存した URL・フォルダ・サムネイル画像などは、アプリと共有機能が共用するアプリグループ領域に、設定はアプリ自身の設定保存領域に保存されます。</p>
+  <ul>
+    <li>保存した URL、ページのタイトル・説明文・サムネイル画像</li>
+    <li>利用者が付けた名称、お気に入り、作成したフォルダ名、並び順</li>
+    <li>設定（ユニバーサルリンクの利用など）</li>
+  </ul>
+  <p>これらの情報は当方に送信されません。アプリを削除すると、端末内のこれらの情報も削除されます。</p>
+
+  <h2>外部への通信</h2>
+  <p>本アプリは、機能の提供のために次の通信を行います。</p>
+  <table>
+    <tr><th>保存した URL のサイト</th><td>ページのタイトル・説明・画像を取得するため、利用者が保存した URL のサイトへ直接アクセスします。ページが指定する画像の配信元（別ドメインの CDN など）へアクセスする場合もあります。IP アドレスが社内・家庭内などのプライベートな範囲にあるリンクや、localhost・.local などのローカルなホスト名のリンクは、ページ情報の自動取得を行いません。この通信は当方のサーバーを経由せず、アクセス先のサイトには、通常のウェブ閲覧と同様に、端末の IP アドレスや通信に関する情報が届き、そのサイトのアクセスログに記録される場合があります。</td></tr>
+    <tr><th>Google（ファビコン表示）</th><td>リンクのサイトアイコンを表示するため、保存したリンクのドメイン名（例: example.com）を Google のファビコン取得サービス（www.google.com/s2/favicons）へ送信します。送信するのはドメイン名のみで、URL の全体（パス部分）、タイトル、説明文は送信しません。Google には、通常のウェブ通信と同様に、端末の IP アドレスなどの通信情報も届きます。送信された情報は、Google のプライバシーポリシー（<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>）に従って取り扱われ、当方がその内容を受け取ることはありません。当方はこの情報を、利用者の追跡や広告の目的で利用しません。</td></tr>
+    <tr><th>アプリ内ブラウザ／他のアプリ</th><td>リンクを開くと、Safari ベースのアプリ内ブラウザ、または対応する他のアプリが開きます。以降の情報の取り扱いは、開いたサイトまたはアプリの方針に従います。</td></tr>
+  </table>
+  <p>上記以外に、本アプリが利用者の情報を外部へ送信することはありません。第三者の広告・解析・追跡のためのサービスは組み込んでいません。</p>
+
+  <h2>バックアップ</h2>
+  <p>「バックアップを書き出し」は、利用者の操作で保存データを JSON ファイルとして書き出します。書き出したファイルの保存先（ファイル App、クラウドストレージ等）は利用者が選択し、その後の取り扱いは保存先のサービスの方針に従います。復元は、利用者が選んだファイルから行います。</p>
+
+  <h2>共有機能（Share Extension）</h2>
+  <p>他のアプリの共有メニューから URL を保存できます。共有された URL は本アプリのデータ領域にのみ保存されます。</p>
+
+  <h2>利用者を追跡する情報の収集</h2>
+  <p>本アプリは、広告識別子（IDFA）を取得せず、利用者を他社のアプリやウェブサイトをまたいで追跡しません。Apple の「App Tracking Transparency」による許可の要求も行いません。</p>
+
+  <h2>データの削除</h2>
+  <p>保存したリンクやフォルダは、アプリ内でいつでも個別に削除できます。アプリを端末から削除(アンインストール)すると、端末内の全データが削除されます。書き出したバックアップファイルは、保存先から利用者自身で削除してください。</p>
+
+  <h2>第三者提供・保管期間</h2>
+  <p>当方は、利用者の個人情報を取得・保有しないため、第三者へ提供することはありません（法令に基づく場合を除く）。なお、上記「外部への通信」のとおり、サイトアイコン表示のため、リンクのドメイン名が Google に送信されます。端末内のデータは、利用者が削除するかアプリを削除するまで端末内に保持されます。</p>
+
+  <h2>子どもの利用</h2>
+  <p>本アプリは、子ども向けに設計されたものではなく、13 歳未満の子どもから意図して個人情報を取得することはありません。そもそも本アプリは、いかなる利用者の個人情報も当方に送信しません。</p>
+
+  <h2>利用者の権利</h2>
+  <p>本アプリのデータは端末内にあり、利用者自身がアプリ内でいつでも確認・編集・削除できます。当方が保有する利用者の個人情報はありませんが、ご不明な点は下記の連絡先までお問い合わせください。</p>
+
+  <h2>本ポリシーの変更</h2>
+  <p>法令の変更や機能の追加に伴い、本ポリシーを変更することがあります。重要な変更は、本ページおよびアプリの更新情報でお知らせします。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>Makio Suda（個人開発者）<br>メール: <a href="mailto:mksudacorporation@gmail.com">mksudacorporation@gmail.com</a></p>
+</section>
+
+<hr class="lang">
+
+<!-- ============================ English ============================ -->
+<section id="en" lang="en">
+  <h1>CrossSave Privacy Policy</h1>
+  <p class="meta">Effective: October 9, 2026 &nbsp;|&nbsp; Last updated: November 13, 2026</p>
+
+  <p>Makio Suda, an individual developer ("we") explains below how the iOS app "CrossSave" (the "App") handles information.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>The App has no accounts, and our servers do not receive your data.</li>
+    <li>The URLs, folders, and other data you save are stored only on your device. However, to show site icons, the App sends the domain name of each saved link to Google's favicon service (see "Network requests" below).</li>
+    <li>The App does not collect or use data to track you, and it does not show ads or run analytics.</li>
+  </ul>
+
+  <h2>Information stored on your device</h2>
+  <p>Based on your actions, the App stores the following on your device. Saved links, folders, and thumbnails are kept in an app-group area shared by the App and its share extension; app settings are kept in the App's own settings storage:</p>
+  <ul>
+    <li>Saved URLs and the page title, description, and thumbnail image</li>
+    <li>Names you set, favorites, folder names, and ordering</li>
+    <li>Settings (such as universal links)</li>
+  </ul>
+  <p>This information is not sent to us. Deleting the App deletes this data from your device.</p>
+
+  <h2>Network requests</h2>
+  <table>
+    <tr><th>Websites you save</th><td>To fetch each page's title, description, and image, the App connects directly to the websites you saved, and may also connect to the host that serves the image the page specifies (for example, a CDN on another domain). The App does not automatically fetch page information for links whose IP address is in a private range (such as a home or company network) or whose host name is local (such as localhost or .local). This request does not pass through our servers. As with a normal browser visit, those sites may receive your device's IP address and request details, and may record them in their access logs.</td></tr>
+    <tr><th>Google (favicons)</th><td>To show each link's site icon, the App sends the domain name of each saved link (for example, example.com) to Google's favicon service (www.google.com/s2/favicons). Only the domain name is sent; the rest of the URL (path), titles, and descriptions are not. As with any web request, Google also receives technical connection information such as your device's IP address. Google handles this information under its own <a href="https://policies.google.com/privacy">privacy policy</a>, and we do not receive it. We do not use this information to track you or for advertising.</td></tr>
+    <tr><th>In-app browser / other apps</th><td>Opening a link launches a Safari-based in-app browser or another app that handles the link. What happens next is governed by that site's or app's policy.</td></tr>
+  </table>
+  <p>The App does not send your information anywhere else. It does not include any third-party advertising, analytics, or tracking services.</p>
+
+  <h2>Backup</h2>
+  <p>"Export Backup" writes your saved data to a JSON file when you choose. You decide where to save it (Files, cloud storage, etc.), and that service's policy applies afterward. Restore reads only the file you select.</p>
+
+  <h2>Share extension</h2>
+  <p>You can save URLs from other apps' share menus. Shared URLs are stored only in the App's data container.</p>
+
+  <h2>Tracking</h2>
+  <p>The App does not access the advertising identifier (IDFA), does not track you across other companies' apps or websites, and does not request App Tracking Transparency permission.</p>
+
+  <h2>Deleting your data</h2>
+  <p>You can delete saved links and folders in the App at any time. Uninstalling the App removes all of its data from your device. Backup files you exported are stored where you saved them, so delete them there yourself.</p>
+
+  <h2>Sharing and retention</h2>
+  <p>We do not obtain or hold your personal information, so we do not share it with third parties (except where required by law). As described under "Network requests," the domain names of saved links are sent to Google to display site icons. Data on your device stays there until you delete it or delete the App.</p>
+
+  <h2>Children</h2>
+  <p>The App is not directed to children, and we do not knowingly collect personal information from children under 13.</p>
+
+  <h2>Your rights</h2>
+  <p>Your data is on your device, and you can view, edit, and delete it in the App at any time. We hold no personal information about you; if you have questions, contact us below.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy when laws change or features are added. We will announce important changes on this page and in app update notes.</p>
+
+  <h2>Contact</h2>
+  <p>Makio Suda (individual developer)<br>Email: <a href="mailto:mksudacorporation@gmail.com">mksudacorporation@gmail.com</a></p>
+</section>
+
+</main>
+</body>
+</html>
