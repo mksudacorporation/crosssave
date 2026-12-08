@@ -1,3 +1,5 @@
-# crosssave-privacy-policy.github.io
-Privacy policy for the CrossSave iOS app
-https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/
+# crosssave
+Support and privacy policy pages for the CrossSave iOS app
+
+- https://mksudacorporation.github.io/crosssave/support/
+- https://mksudacorporation.github.io/crosssave/privacy/
