@@ -50,7 +50,7 @@
   <h1>CrossSave サポート</h1>
 
   <h2>CrossSave とは</h2>
-  <p>気になったリンクを、どのアプリからでも共有ボタンですばやく保存し、あとでフォルダに整理できる iPhone アプリです。アカウント登録は不要で、保存したリンクやフォルダはお使いの iPhone の中にだけ保存されます（運営者のサーバーはありません）。</p>
+  <p>気になったリンクを、どのアプリからでも共有ボタンですばやく保存し、あとでフォルダに整理できる iPhone アプリです。アカウント登録は不要で、保存したリンクやフォルダはお使いの iPhone の中に保存されます（運営者のサーバーはありません）。</p>
 
   <h2>リンクの保存方法</h2>
   <ol>
@@ -58,6 +58,7 @@
     <li>共有ボタン（四角から矢印が出たアイコン）をタップします。</li>
     <li>共有シートの「CrossSave」をタップします。「保存しました」と表示されれば保存完了です。</li>
   </ol>
+  <p>「Settings」の「保存時にフォルダを選ぶ」「保存時に名前を付ける」をオンにすると、保存するときに保存先のフォルダや名前を入力できます。</p>
   <h3>共有シートに CrossSave が表示されないとき</h3>
   <ol>
     <li>共有シートのアプリ一覧を右端までスクロールし、「その他」をタップします。</li>
@@ -69,21 +70,25 @@
   <ul>
     <li>保存したリンクは、まず「Stack」タブに届きます。タップで開き、長押しで名前の変更、フォルダへの移動、お気に入り、削除などができます。</li>
     <li>「Folders」タブの「新しいフォルダ」でフォルダを作成し、リンクをテーマごとに整理できます。お気に入りにしたリンクは Folders の上部にまとまります。</li>
+    <li>フォルダを開いて「新しいフォルダ」をタップすると、中にフォルダを作れます（5階層まで）。フォルダは長押しの「移動」で別のフォルダへ移せます。</li>
+    <li>フォルダを削除すると、中のフォルダとリンクも削除されます。削除した直後なら「取り消す」で戻せます。</li>
     <li>検索では、URL やタイトルから保存済みのリンクを探せます。並び順（新しい順・古い順・タイトル・ドメイン）も変更できます。</li>
   </ul>
 
   <h2>バックアップと復元</h2>
   <ul>
     <li>「Settings」の「バックアップを書き出し」で、すべてのフォルダとリンクを JSON ファイルとして保存できます。保存先（ファイル App など）はご自身で選べます。</li>
-    <li>「バックアップから復元」で、書き出した JSON ファイルを選ぶと復元できます。<strong>復元すると現在のデータは上書きされます。</strong>実行前に書き出しておくと安心です。</li>
-    <li>機種変更の際は、書き出したファイルを新しい iPhone に移して復元してください。</li>
+    <li>「自動バックアップ」をオンにすると、アプリを閉じるときに変更があれば、「ファイル」アプリの「このiPhone内」→「CrossSave」へ自動で保存し、直近3日分を残します。画像は含まず、復元後に取り直します。保存先は iCloud Drive などに変えられます（アプリのフォルダに保存した分は、アプリを削除すると消えます）。</li>
+    <li>自動バックアップに失敗すると「Settings」に表示されます。「保存先」からフォルダを選び直してください。</li>
+    <li>「バックアップから復元」で、書き出した JSON ファイルや自動バックアップのファイルを選ぶと復元できます。<strong>復元すると現在のデータは上書きされます。</strong>実行前に書き出しておくと安心です。</li>
+    <li>機種変更の際は、書き出したファイル（または iCloud Drive に保存した自動バックアップ）を新しい iPhone で選んで復元してください。</li>
   </ul>
 
   <h2>よくある質問</h2>
   <h3>データはどこに保存されますか？</h3>
-  <p>保存したリンクやフォルダは、お使いの iPhone の中にだけ保存されます。CrossSave に運営者のサーバーはなく、アカウントもありません。広告・解析・追跡も行いません。ただし、サイトのアイコンを表示するため、保存したリンクのドメイン名（例: example.com）のみを Google のファビコン取得サービスへ送信します（URL の全体、タイトル、説明文は送信しません）。詳しくは<a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">プライバシーポリシー</a>をご覧ください。</p>
+  <p>保存したリンクやフォルダは、お使いの iPhone の中にだけ保存されます（バックアップを使う場合は、ご自身が選んだ保存先にもファイルが作られます）。CrossSave に運営者のサーバーはなく、アカウントもありません。広告・解析・追跡も行いません。ただし、サイトのアイコンを表示するため、保存したリンクのドメイン名（例: example.com）のみを Google のファビコン取得サービスへ送信します（URL の全体、タイトル、説明文は送信しません）。詳しくは<a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">プライバシーポリシー</a>をご覧ください。</p>
   <h3>データを削除するには？</h3>
-  <p>リンクやフォルダはアプリ内で個別に削除できます。アプリを削除すると、端末内のすべてのデータが削除されます。書き出したバックアップファイルは、保存先から削除してください。</p>
+  <p>リンクやフォルダはアプリ内で個別に削除できます。アプリを削除すると、端末内のすべてのデータが削除されます。書き出したバックアップファイルや、ご自身で選んだ保存先の自動バックアップは残るため、保存先から削除してください。</p>
   <h3>リンクがアプリ内ブラウザで開く／他のアプリで開く違いは？</h3>
   <p>「Settings」の「ユニバーサルリンクを開く」をオフにすると、リンクはアプリ内ブラウザで開きます。オンにすると、Amazon や YouTube など対応するアプリがあるリンクは、そのアプリで直接開きます。</p>
   <h3>タイトルや画像が表示されません</h3>
@@ -102,7 +107,7 @@
   <h1>CrossSave Support</h1>
 
   <h2>What is CrossSave?</h2>
-  <p>CrossSave is an iPhone app that lets you save links from any app with the share sheet and organize them into folders later. There is no account to create, and your saved links and folders are stored only on your iPhone (there is no developer server).</p>
+  <p>CrossSave is an iPhone app that lets you save links from any app with the share sheet and organize them into folders later. There is no account to create, and your saved links and folders are stored on your iPhone (there is no developer server).</p>
 
   <h2>How to save a link</h2>
   <ol>
@@ -110,6 +115,7 @@
     <li>Tap the Share button (the square with an arrow).</li>
     <li>Tap "CrossSave" in the share sheet. When "Saved!" appears, you're done.</li>
   </ol>
+  <p>Turn on "Choose Folder When Saving" or "Name Links When Saving" in Settings to pick a folder or enter a name as you save.</p>
   <h3>If CrossSave doesn't appear in the share sheet</h3>
   <ol>
     <li>Scroll the row of apps in the share sheet to the far right and tap "More".</li>
@@ -121,21 +127,25 @@
   <ul>
     <li>Saved links arrive in the Stack tab first. Tap a link to open it, or touch and hold to rename it, move it to a folder, favorite it, or delete it.</li>
     <li>Create folders with "New Folder" in the "Folders" tab to group links by topic. Links you mark as favorites are collected at the top of Folders.</li>
+    <li>Open a folder and tap "New Folder" to create a folder inside it (up to 5 levels). Touch and hold a folder and choose "Move" to put it in another folder.</li>
+    <li>Deleting a folder also deletes the folders and links inside it. Tap "Undo" right after deleting to bring them back.</li>
     <li>Search finds saved links by URL or title. You can also change the sort order (newest, oldest, title, or domain).</li>
   </ul>
 
   <h2>Backup and restore</h2>
   <ul>
     <li>"Export Backup" in Settings saves all your folders and links as a JSON file. You choose where it goes, such as the Files app.</li>
-    <li>"Restore from Backup" reads a JSON file you exported. <strong>Restoring replaces your current data</strong>, so export first to be safe.</li>
-    <li>When you get a new iPhone, move the exported file to it and restore.</li>
+    <li>Turn on "Automatic Backup" to save a backup when you leave the app, if anything changed, to Files &gt; On My iPhone &gt; CrossSave. The 3 most recent days are kept. Images aren't included and are downloaded again after restoring. You can change "Save Location" to iCloud Drive or another folder (backups in the app's folder are deleted when you delete the app).</li>
+    <li>If an automatic backup fails, Settings shows a message. Choose the folder again from "Save Location".</li>
+    <li>"Restore from Backup" reads a JSON file you exported or an automatic backup file. <strong>Restoring replaces your current data</strong>, so export first to be safe.</li>
+    <li>When you get a new iPhone, choose the exported file (or an automatic backup saved in iCloud Drive) on it and restore.</li>
   </ul>
 
   <h2>FAQ</h2>
   <h3>Where is my data stored?</h3>
-  <p>Your saved links and folders are stored only on your iPhone. CrossSave has no developer server and no account, and it does not show ads, run analytics, or track you. To display site icons, however, the App sends only the domain name of each saved link (for example, example.com) to Google's favicon service; full URLs, titles, and descriptions are not sent. See the <a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">Privacy Policy</a> for details.</p>
+  <p>Your saved links and folders are stored only on your iPhone (if you use backups, files are also created in the location you choose). CrossSave has no developer server and no account, and it does not show ads, run analytics, or track you. To display site icons, however, the App sends only the domain name of each saved link (for example, example.com) to Google's favicon service; full URLs, titles, and descriptions are not sent. See the <a href="https://mksudacorporation.github.io/crosssave-privacy-policy.github.io/">Privacy Policy</a> for details.</p>
   <h3>How do I delete my data?</h3>
-  <p>Delete links and folders in the app at any time. Deleting the app removes all of its data from your device. Backup files you exported stay where you saved them, so delete those there.</p>
+  <p>Delete links and folders in the app at any time. Deleting the app removes all of its data from your device. Backup files you exported, and automatic backups in a folder you chose, stay there, so delete those there.</p>
   <h3>What's the difference between opening links in the app and in another app?</h3>
   <p>With "Open Universal Links" turned off, links open in the in-app browser. With it turned on, links that have a matching app, such as Amazon or YouTube, open directly in that app.</p>
   <h3>A title or image is missing.</h3>
